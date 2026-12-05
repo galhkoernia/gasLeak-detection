@@ -75,6 +75,16 @@ Nilai `value` dan `gas_status` adalah **status digital biner** (`0` aman, `1` ga
 
 Modul MQ-2 memerlukan waktu pemanasan dan kalibrasi sesuai petunjuk produsennya. Ambang deteksi digital biasanya ditentukan oleh pengaturan pada modul; sketch ini tidak membaca pin analog A0 dan tidak menghitung ppm.
 
-## Catatan kredensial
+## Developer
 
-Beberapa sketch memiliki kredensial Wi-Fi atau Blynk yang ditulis langsung di dalam source code. Jangan membagikan atau mengunggah kredensial tersebut ke repository publik. Ganti kredensial dengan milik Anda sendiri; jika kredensial yang pernah tertanam sudah terekspos, cabut atau rotasi kredensial itu. Sebelum membagikan proyek, hapus nilai rahasia dari file dan riwayat commit yang akan dipublikasikan.
+**Galuh Kurnia Pratama**
+
+- Contribution: ArtConnect Community Frontend
+
+Physics Student · Instrumentation · Software Engineering Entusiast
+
+Building practical systems through the integration of **physics, electronics, software, and engineering**.
+
+---
+
+© 2026 Galuh Kurnia Pratama. All rights reserved.
